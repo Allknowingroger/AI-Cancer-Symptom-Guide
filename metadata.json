@@ -1,0 +1,5 @@
+{
+  "name": "AI Cancer Symptom Guide",
+  "description": "An AI-powered informational tool to help users understand potential cancer symptoms and investigation pathways, based on NICE guidance. Features text-based Q&A with search grounding and image analysis capabilities. This tool is not a substitute for professional medical advice.",
+  "requestFramePermissions": []
+}
